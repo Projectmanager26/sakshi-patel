@@ -1,16 +1,16 @@
 {
   "meta": {
     "pageTitle": "Happy Birthday Queen ✨👑",
-    "recipientName": "Elena",
-    "defaultTheme": "lunarRose",
+    "recipientName": "Sakshi",
+    "defaultTheme": "nebulaViolet",
     "waxSealMonogram": "♛"
   },
   "curtain": {
     "badge": "BIRTHDAY COUNTDOWN",
     "title": "Happy Birthday Countdown 👑",
     "subtitle": "A special birthday surprise is waiting behind the curtains",
-    "nextBirthdayMonth": 8,
-    "nextBirthdayDay": 15,
+    "nextBirthdayMonth": 2,
+    "nextBirthdayDay": 11,
     "ctaText": "✨ Tap To Open Curtains ✨"
   },
   "vault": {
@@ -18,15 +18,13 @@
     "title": "Secret Passcode",
     "subtitle": "Enter our passcode to unlock your birthday surprise.",
     "passcodes": [
-      "BESTIE",
-      "1234",
-      "2026"
+      "1102"
     ],
     "placeholder": "Passcode...",
     "button": "Unlock Celebration ✨",
     "hintBtn": "Need a hint?",
-    "hint": "Hint: Try BESTIE, 1234, or 2026",
-    "wrong": "Wrong passcode — try BESTIE or 1234!",
+    "hint": "Hint: Your special 4-digit date (DDMM) ✨",
+    "wrong": "Wrong passcode — try your special 4 digits!",
     "loadingKicker": "UNLOCKING COSMOS",
     "loadingText": "Preparing your birthday sky..."
   },
@@ -94,7 +92,7 @@
     "enabled": true,
     "title": "Seconds You've Made The World Brighter",
     "subtitle": "Every single moment since you arrived",
-    "birthDateISO": "2004-08-15T00:00:00",
+    "birthDateISO": "2005-02-11T00:00:00",
     "labels": {
       "days": "Days",
       "hours": "Hours",
@@ -219,17 +217,22 @@
   },
   "envelope": {
     "sectionTitle": "A Special Letter For You",
-    "frontLabel": "PRIVATE KEEPSAKE FOR ELENA",
+    "frontLabel": "PRIVATE KEEPSAKE FOR SAKSHI",
     "sealPrompt": "Tap the wax seal to break it",
     "crest": "ROYAL EDITION • PERSONAL KEEPSAKE",
-    "greeting": "Dearest Elena,",
+    "greeting": "Dear Sakshi,",
     "paragraphs": [
-      "Happy Birthday! Today celebrates the day you arrived and made life warmer, funnier, and infinitely brighter.",
-      "Seeing your journey from your earliest childhood snapshots to the remarkable person you are today is truly inspiring. Thank you for every laugh, late-night talk, and unforgettable memory.",
-      "May this new chapter bring you boundless joy, radiant health, and every single dream you've wished upon the stars."
+      "Many, many happy returns of the day! ❤️🎂",
+      "First of all, I wish you a very happy birthday! May this year bring you endless happiness, success, peace, and countless beautiful memories.",
+      "I want to tell you something: never try to be the moon, which depends on someone else's light to shine. Be the SUN! ☀️ Be your own source of light. Shine so brightly that you not only illuminate your own world, but also bring light into the lives of your family, friends, and everyone who matters to you.",
+      "Never let someone else decide your worth, and never wait for someone to appreciate your shine. Believe in yourself, chase your dreams, build your own identity, and become someone you are genuinely proud of.",
+      "There will be days when life gets difficult, when things don't go as planned, and when you might even doubt yourself. Remember—even the sun faces clouds, yet it never stops shining.",
+      "I wish that you grow not just in age, but in wisdom, strength, confidence, and kindness. May you achieve everything you dream of and become the best version of yourself.",
+      "And no matter how far life takes us or how busy things get, I hope we always keep this friendship alive.",
+      "Once again, Happy Birthday! Keep smiling, keep growing, and never stop shining. Be the reason your world becomes a little brighter. ❤️"
     ],
-    "signOff": "With all my love & endless celebration,",
-    "signature": "Your Best Friend"
+    "signOff": "With warmest wishes,",
+    "signature": "Your Friend"
   },
   "queenFinale": {
     "kicker": "GRAND FINALE • FOREVER ICON ✨",
